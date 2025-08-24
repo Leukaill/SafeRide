@@ -1,0 +1,71 @@
+Project Concept: SafeRide Mobile App
+
+A mobile application for school transportation management that improves student safety and enables real-time tracking and communication.
+
+🎯 Key Goals
+
+Enhance safety: Parents, school admins, and transport managers can know where buses/students are in real time.
+
+Improve communication: Immediate alerts for delays, emergencies, or route changes.
+
+Efficient management: Better scheduling, route assignments, and monitoring of school buses.
+
+👥 Target Users & What They Do
+
+Parents
+
+Track child’s location in real time (pickup & drop-off).
+
+Receive alerts in case of emergencies or delays.
+
+School administrators
+
+Manage bus routes and assign drivers.
+
+Mark attendance of students.
+
+Communicate directly with parents.
+
+Bus drivers
+
+Update journey status.
+
+Report incidents or delays.
+
+Transport managers
+
+Oversee scheduling.
+
+Monitor trips.
+
+Ensure safe operation of vehicles.
+
+🛠️ Tech Stack & Tools (from your doc)
+
+Android Studio → main IDE.
+
+Java + XML → app logic + UI design.
+
+Firebase → real-time database, cloud storage, notifications.
+
+Google Maps API → location tracking, live route mapping, ETA.
+
+Emulator + Physical devices → testing.
+
+Black-box testing → ensure inputs/outputs work correctly.
+
+🏗️ What You’ll Actually Build
+
+A mobile app with:
+
+Login/signup (parents, drivers, admins).
+
+Real-time student tracking (via Google Maps + Firebase).
+
+Notifications/alerts (delay, emergency, pickup/drop updates).
+
+Admin dashboard (route assignment, attendance, scheduling).
+
+Driver dashboard (journey updates, incident reporting).
+
+Essentially, a school bus safety & management app that connects parents, drivers, and school staff.
