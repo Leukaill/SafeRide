@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="120dp"
+    android:height="120dp"
+    android:viewportWidth="120"
+    android:viewportHeight="120">
+    
+    <!-- Background circle -->
+    <path
+        android:fillColor="@color/primary_blue"
+        android:pathData="M60,10 C32.4,10 10,32.4 10,60 C10,87.6 32.4,110 60,110 C87.6,110 110,87.6 110,60 C110,32.4 87.6,10 60,10 Z" />
+    
+    <!-- Bus body -->
+    <path
+        android:fillColor="@color/surface_white"
+        android:pathData="M35,45 L85,45 C88.3,45 91,47.7 91,51 L91,75 C91,78.3 88.3,81 85,81 L35,81 C31.7,81 29,78.3 29,75 L29,51 C29,47.7 31.7,45 35,45 Z" />
+    
+    <!-- Bus windows -->
+    <path
+        android:fillColor="@color/primary_blue_light"
+        android:pathData="M33,48 L52,48 C53.1,48 54,48.9 54,50 L54,58 C54,59.1 53.1,60 52,60 L33,60 C31.9,60 31,59.1 31,58 L31,50 C31,48.9 31.9,48 33,48 Z" />
+    
+    <path
+        android:fillColor="@color/primary_blue_light"
+        android:pathData="M58,48 L77,48 C78.1,48 79,48.9 79,50 L79,58 C79,59.1 78.1,60 77,60 L58,60 C56.9,60 56,59.1 56,58 L56,50 C56,48.9 56.9,48 58,48 Z" />
+    
+    <path
+        android:fillColor="@color/primary_blue_light"
+        android:pathData="M81,48 L87,48 C88.1,48 89,48.9 89,50 L89,58 C89,59.1 88.1,60 87,60 L81,60 C79.9,60 79,59.1 79,58 L79,50 C79,48.9 79.9,48 81,48 Z" />
+    
+    <!-- Bus wheels -->
+    <path
+        android:fillColor="@color/text_primary"
+        android:pathData="M42,72 C45.3,72 48,74.7 48,78 C48,81.3 45.3,84 42,84 C38.7,84 36,81.3 36,78 C36,74.7 38.7,72 42,72 Z" />
+    
+    <path
+        android:fillColor="@color/text_primary"
+        android:pathData="M78,72 C81.3,72 84,74.7 84,78 C84,81.3 81.3,84 78,84 C74.7,84 72,81.3 72,78 C72,74.7 74.7,72 78,72 Z" />
+    
+    <!-- Wheel centers -->
+    <path
+        android:fillColor="@color/surface_white"
+        android:pathData="M42,75 C43.7,75 45,76.3 45,78 C45,79.7 43.7,81 42,81 C40.3,81 39,79.7 39,78 C39,76.3 40.3,75 42,75 Z" />
+    
+    <path
+        android:fillColor="@color/surface_white"
+        android:pathData="M78,75 C79.7,75 81,76.3 81,78 C81,79.7 79.7,81 78,81 C76.3,81 75,79.7 75,78 C75,76.3 76.3,75 78,75 Z" />
+    
+    <!-- Bus door -->
+    <path
+        android:fillColor="@color/secondary_orange"
+        android:pathData="M83,60 L87,60 C88.1,60 89,60.9 89,62 L89,72 C89,73.1 88.1,74 87,74 L83,74 C81.9,74 81,73.1 81,72 L81,62 C81,60.9 81.9,60 83,60 Z" />
+    
+    <!-- Shield overlay for safety -->
+    <path
+        android:fillColor="@color/accent_green"
+        android:fillAlpha="0.8"
+        android:pathData="M60,25 L52,33 L52,45 L68,45 L68,33 Z" />
+    
+    <!-- Checkmark in shield -->
+    <path
+        android:strokeColor="@color/surface_white"
+        android:strokeWidth="2"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M56,35 L59,38 L64,32" />
+</vector>

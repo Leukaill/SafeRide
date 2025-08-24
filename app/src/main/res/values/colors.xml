@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Material Design Base Colors -->
+    <color name="purple_200">#FFBB86FC</color>
+    <color name="purple_500">#FF6200EE</color>
+    <color name="purple_700">#FF3700B3</color>
+    <color name="teal_200">#FF03DAC5</color>
+    <color name="teal_700">#FF018786</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    
+    <!-- SafeRide Sky Blue Theme -->
+    <color name="primary_sky_blue">#FF87CEEB</color>
+    <color name="primary_sky_blue_dark">#FF6BB6FF</color>
+    <color name="primary_sky_blue_light">#FFB8E6FF</color>
+    <color name="sky_blue_accent">#FF4FC3F7</color>
+    
+    <color name="secondary_blue">#FF29B6F6</color>
+    <color name="secondary_blue_dark">#FF1976D2</color>
+    <color name="secondary_blue_light">#FF81D4FA</color>
+    
+    <color name="accent_orange">#FFFF9800</color>
+    <color name="accent_orange_dark">#FFF57C00</color>
+    <color name="accent_orange_light">#FFFFCC02</color>
+    
+    <color name="accent_green">#FF4CAF50</color>
+    <color name="accent_green_dark">#FF388E3C</color>
+    <color name="accent_green_light">#FF81C784</color>
+    
+    <!-- Surface Colors (Primarily White) -->
+    <color name="surface_white">#FFFFFFFF</color>
+    <color name="surface_light">#FAFBFC</color>
+    <color name="surface_card">#FFFFFFFF</color>
+    <color name="surface_elevated">#FFFFFFFF</color>
+    <color name="surface_background">#FFF5F8FA</color>
+    
+    <!-- Text Colors -->
+    <color name="text_primary">#FF2C3E50</color>
+    <color name="text_secondary">#FF7B8794</color>
+    <color name="text_hint">#FFBDC3C7</color>
+    <color name="text_on_primary">#FFFFFFFF</color>
+    <color name="text_on_surface">#FF2C3E50</color>
+    
+    <!-- Status Colors -->
+    <color name="error_red">#FFE74C3C</color>
+    <color name="error_red_dark">#FFC0392B</color>
+    <color name="error_red_light">#FFFDEAEA</color>
+    
+    <color name="success_green">#FF27AE60</color>
+    <color name="success_green_dark">#FF229954</color>
+    <color name="success_green_light">#FFE8F8F5</color>
+    
+    <color name="warning_orange">#FFF39C12</color>
+    <color name="warning_orange_dark">#FFE67E22</color>
+    <color name="warning_orange_light">#FFFEF9E7</color>
+    
+    <!-- Background Gradients (White to Sky Blue) -->
+    <color name="gradient_start">#FFFFFFFF</color>
+    <color name="gradient_center">#FFF0F8FF</color>
+    <color name="gradient_end">#FFE6F3FF</color>
+    
+    <!-- Legacy colors for compatibility -->
+    <color name="colorPrimary">#FF87CEEB</color>
+    <color name="colorPrimaryDark">#FF6BB6FF</color>
+    <color name="colorAccent">#FF4FC3F7</color>
+    
+    <!-- Semi-transparent colors -->
+    <color name="overlay_dark">#80000000</color>
+    <color name="overlay_light">#4087CEEB</color>
+    <color name="overlay_white">#CCFFFFFF</color>
+    <color name="divider">#1F87CEEB</color>
+    
+    <!-- Navigation and Status Bar -->
+    <color name="status_bar">#FF6BB6FF</color>
+    <color name="navigation_bar">#FFFFFFFF</color>
+</resources>

@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1039036456847",
+    "project_id": "eductrack-v2",
+    "storage_bucket": "eductrack-v2.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1039036456847:android:7fb85861a19124ea62f5fa",
+        "android_client_info": {
+          "package_name": "com.saferide.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDgHVjVsc1cms2aIZ3TmH67kxtzvTA-qz8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
